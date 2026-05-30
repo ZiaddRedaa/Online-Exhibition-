@@ -1,0 +1,177 @@
+@import "color.css";
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Georgia', serif;
+    line-height: 1.7;
+    color: var(--color);
+    background: var(--back_ground);
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.hero {
+    background: linear-gradient(135deg, var(--color) 0%, var(--other) 100%);
+    color: var(--back_ground);
+    padding: 80px 0;
+    text-align: center;
+}
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+    animation: fadeInUp 1s ease;
+}
+.section {
+    padding: 80px 0;
+}
+.section-alt {
+    background: var(--oo);
+}
+.section-title {
+    font-size: 36px;
+    margin-bottom: 40px;
+    text-align: center;
+    color: var(--color);
+    position: relative;
+    padding-bottom: 15px;
+}
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: var(--main);
+}
+.intro-text {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    text-align: justify;
+    color: var(--gray);
+}
+.logo-center {
+    text-align: center;
+    margin: 40px 0;
+}
+.logo-center img {
+    max-width: 200px;
+    height: auto;
+}
+.exhibitions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+.exhibition-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+.exhibition-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+.exhibition-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+.exhibition-card:hover img {
+    transform: scale(1.1);
+}
+.exhibition-card .overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+    padding: 20px;
+    color: var(--back_ground);
+}
+.exhibition-card h3 {
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.4;
+}
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px;
+    margin-top: 60px;
+}
+.service-item {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.service-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+.service-item:hover img {
+    transform: scale(1.02);
+}
+.service-content h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: var(--color);
+}
+.service-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--gray);
+}
+.unesco-link {
+    color: var(--main);
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: 2px solid var(--main);
+    transition: color 0.3s ease;
+}
+.unesco-link:hover {
+    color: #b8941f;
+}
+footer {
+    background: var(--color);
+    color: var(--back_ground);
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 80px;
+}
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.fade-in {
+    opacity: 0;
+    animation: fadeInUp 0.8s ease forwards;
+}
